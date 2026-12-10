@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 310" fill="none">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" stroke="#596054" stroke-opacity=".32" stroke-width=".7"/>
+    </pattern>
+    <linearGradient id="beam" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#d5f169" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#d5f169" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="310" fill="url(#grid)"/>
+  <g stroke="#747b6e" stroke-width="1">
+    <path d="M73 80h77l30 32h95l28-28h69l35 44h43"/>
+    <path d="M73 224h77l30-31h95l28 30h69l35-39h43"/>
+    <path d="M180 112v81M275 112v111M372 84v54M372 169v54"/>
+    <path d="M150 80v-27h64M150 224v34h64M404 128v-41h46M404 189v43h46" stroke-dasharray="3 5"/>
+  </g>
+  <g stroke="url(#beam)" stroke-width="2">
+    <path d="M73 80h77l30 32h95l28-28h69l35 44h43"/>
+    <path d="M180 112v81M275 112v111"/>
+  </g>
+  <g fill="#171a16" stroke="#929a86" stroke-width="1.2">
+    <rect x="42" y="63" width="62" height="34" rx="2"/>
+    <rect x="42" y="207" width="62" height="34" rx="2"/>
+    <rect x="150" y="96" width="60" height="32" rx="2"/>
+    <rect x="150" y="177" width="60" height="32" rx="2"/>
+    <rect x="246" y="96" width="58" height="32" rx="2"/>
+    <rect x="246" y="207" width="58" height="32" rx="2"/>
+    <rect x="340" y="68" width="64" height="32" rx="2"/>
+    <rect x="340" y="207" width="64" height="32" rx="2"/>
+    <rect x="431" y="111" width="57" height="34" rx="2"/>
+    <rect x="431" y="172" width="57" height="34" rx="2"/>
+  </g>
+  <g fill="#d5f169">
+    <circle cx="73" cy="80" r="3"/>
+    <circle cx="180" cy="112" r="3"/>
+    <circle cx="275" cy="112" r="3"/>
+    <circle cx="372" cy="84" r="3"/>
+    <circle cx="450" cy="128" r="3"/>
+  </g>
+  <g fill="#b9c0af" font-family="monospace" font-size="7" letter-spacing="1">
+    <text x="53" y="83">INPUT</text>
+    <text x="53" y="227">INPUT</text>
+    <text x="161" y="115">BOUNDARY</text>
+    <text x="161" y="196">BOUNDARY</text>
+    <text x="257" y="115">SERVICE</text>
+    <text x="257" y="226">SERVICE</text>
+    <text x="352" y="87">STATE</text>
+    <text x="352" y="226">STATE</text>
+    <text x="441" y="131">OUTPUT</text>
+    <text x="441" y="192">OUTPUT</text>
+  </g>
+  <path d="M21 21h12M21 21v12m478-12h-12m12 0v12M21 289h12m-12 0v-12m478 12h-12m12 0v-12" stroke="#9aa18e" stroke-opacity=".65"/>
+</svg>
