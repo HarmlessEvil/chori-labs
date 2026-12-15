@@ -10,7 +10,7 @@
   --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
   --sans: "Avenir Next", Avenir, "Segoe UI", sans-serif;
   --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-  font-family: var(--sans);
+  font-family: var(--sans, sans-serif), sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
@@ -88,7 +88,7 @@ a:focus-visible {
   place-items: center;
   border: 1px solid currentColor;
   border-radius: 50%;
-  font-family: var(--serif);
+  font-family: var(--serif, serif), serif;
   font-size: 1.2rem;
   font-style: italic;
   line-height: 1;
@@ -180,7 +180,7 @@ a:focus-visible {
 .project-index,
 .project-language,
 .copyright {
-  font-family: var(--mono);
+  font-family: var(--mono, monospace), monospace;
   font-size: 0.66rem;
   letter-spacing: 0.08em;
   line-height: 1.5;
@@ -225,7 +225,7 @@ h2 {
 
 .hero h1 em {
   color: var(--acid);
-  font-family: var(--serif);
+  font-family: var(--serif, serif), serif;
   font-weight: 400;
 }
 
@@ -474,7 +474,7 @@ h2 {
 .principles li > span {
   padding-top: 0.2rem;
   color: var(--acid);
-  font-family: var(--mono);
+  font-family: var(--mono, monospace), monospace;
   font-size: 0.62rem;
 }
 
@@ -680,49 +680,6 @@ h2 {
   color: #92978d;
   font-size: 0.56rem;
   text-align: right;
-}
-
-.error-page {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  color: var(--paper-bright);
-  background: var(--ink);
-}
-
-.error-page main {
-  display: grid;
-  flex: 1;
-  place-items: center;
-  padding: 5rem 1.25rem;
-}
-
-.error-content {
-  width: min(100%, 680px);
-}
-
-.error-code {
-  margin: 0 0 1.5rem;
-  color: var(--acid);
-  font-family: var(--mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.1em;
-}
-
-.error-content h1 {
-  margin: 0;
-  font-size: clamp(3.5rem, 10vw, 7rem);
-  line-height: 0.98;
-}
-
-.error-content > p:not(.error-code) {
-  max-width: 420px;
-  margin: 1.4rem 0 2rem;
-  color: #c2c5bc;
-}
-
-.error-footer {
-  grid-template-columns: 1fr auto;
 }
 
 @media (min-width: 1500px) {
