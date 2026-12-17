@@ -1,0 +1,7 @@
+.assetsignore
+.git
+.gitignore
+.idea
+.wrangler
+README.md
+wrangler.jsonc
