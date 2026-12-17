@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
   <title id="title">Chori Labs — Software engineering, considered</title>
-  <desc id="desc">Backend systems. Thoughtfully built.</desc>
+  <desc id="desc">Backend systems. Thoughtfully built</desc>
   <rect width="1200" height="630" fill="#171a16"/>
   <path d="M748 0v630" stroke="#444941"/>
   <circle cx="95" cy="81" r="24" fill="none" stroke="#f3f1e9" stroke-width="1.5"/>
@@ -10,7 +10,7 @@
   <text x="95" y="200" fill="#bdc0b5" font-family="monospace" font-size="14" letter-spacing="2">SOFTWARE DEVELOPMENT &amp; CONSULTING</text>
   <text x="90" y="330" fill="#faf9f4" font-family="Arial,sans-serif" font-size="82" font-weight="500" letter-spacing="-5">Backend systems.</text>
   <text x="90" y="426" fill="#d5f169" font-family="Georgia,serif" font-size="92" font-style="italic" letter-spacing="-4">Thoughtfully</text>
-  <text x="90" y="512" fill="#faf9f4" font-family="Arial,sans-serif" font-size="82" font-weight="500" letter-spacing="-5">built.</text>
+  <text x="90" y="512" fill="#faf9f4" font-family="Arial,sans-serif" font-size="82" font-weight="500" letter-spacing="-5">built</text>
   <g transform="translate(765 154) scale(.76)">
     <rect width="520" height="310" fill="#1c201b"/>
     <path d="M73 80h77l30 32h95l28-28h69l35 44h43M73 224h77l30-31h95l28 30h69l35-39h43" fill="none" stroke="#747b6e" stroke-width="2"/>
