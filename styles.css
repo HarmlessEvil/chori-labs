@@ -472,6 +472,7 @@ p {
 
 .approach-inner {
     display: grid;
+    align-items: center;
     grid-template-columns: 0.8fr 1.2fr;
     gap: clamp(3rem, 8vw, 8.5rem);
     padding-block: 7rem 7.6rem;
